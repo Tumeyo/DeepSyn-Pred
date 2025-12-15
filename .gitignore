@@ -1,0 +1,15 @@
+/datasets/**
+/saves/**
+.vscode/
+*.directory
+
+!*.gitkeep
+
+\.idea/
+
+src/__pycache__/
+
+cb18_src/__pycache__/
+
+cb18/__pycache__/
+.aider*
